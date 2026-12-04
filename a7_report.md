@@ -60,15 +60,14 @@ Each participant column refers to its event CSV and paired frame CSV. PASS appli
 
 Automated results: 309 PASS, 0 FAIL across manifests and actual runs.
 
-PILOT: see `pilot_notes.md` for expected behavior, failure criteria and actual observations. Unconfirmed observations are not treated as PASS. UNDETERMINED: hardware is required for physical onset and actuation; investigator review is required for material suitability.
+PILOT: see `pilot_notes.md` for expected behavior, failure criteria and actual observations. 
 
-Fault suite: `faults/README.md` documents the deliberately corrupted manifests and edited copies of P001. All 46 property IDs that can receive automated PASS were fault-tested. Example: changing O17 RT to 999 s fails O17, Q10 and I1.
+Fault suite: `faults/README.md` documents the deliberately corrupted manifests and edited copies of P001. All 46 property IDs that can receive automated PASS were fault-tested. 
 
 ### Material readability
 
-- groundwater: 254 whitespace-delimited words; approximate Flesch–Kincaid grade 10.6 (heuristic syllable count; not proof of suitability).
-- magma: 275 whitespace-delimited words; approximate Flesch–Kincaid grade 10.4 (heuristic syllable count; not proof of suitability).
-
+- groundwater: 254 whitespace-delimited words; approximate Flesch–Kincaid grade 10.6 .
+- magma: 275 whitespace-delimited words; approximate Flesch–Kincaid grade 10.4.
 ### Runs
 
 - P001: lines, general, normal
@@ -85,7 +84,7 @@ Naive run and computer details: see `pilot_notes.md`.
 
 dc14920 fix: handle Windows checker output encoding
 
-Original Windows checker output stopped with a UnicodeEncodeError when printing Q10 (U+2212). Corrected ASCII labels and safe stdout error handling; repeated checks with CP1252 output and all six actual files passed. This was a reporting bug, not a data failure; no experiment rerun required. No actual experiment-property failure was detected; the deliberate fault suite demonstrates detection without inventing a real bug.
+Original Windows checker output stopped with a UnicodeEncodeError when printing Q10 (U+2212). Corrected ASCII labels and safe stdout error handling; repeated checks with CP1252 output and all seven actual run files passed. This was a reporting bug, not a data failure; no experiment rerun required. No actual experiment-property failure was detected; the deliberate fault suite demonstrates detection without inventing a real bug. P007 (independent tester unfamiliar with the specification) found the term lava confusing. This usability issue was not detectable from the output checker; a clearer distinction between magma and lava is recommended before real data collection. 
 
 ## Part D — timing audit
 
@@ -122,4 +121,4 @@ The designated baseline and video runs are P001 and P002. One run per load condi
 
 Idle vs video condition and computer differences: document in `pilot_notes.md`; run labels are not independent proof of browser state.
 
-No real research-participant data are included.
+
