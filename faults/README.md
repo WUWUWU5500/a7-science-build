@@ -1,6 +1,6 @@
 # Fault files
 
-Source: `tests/SYNTHETIC_events.csv`. Synthetic checker fixture; not collected data. Regenerate from a completed real test run when possible.
+Source: `data/P001_events.csv`. Edited copies of a completed test run.
 
 Every listed fault is executed by this generator. PASS is never inferred from a synthetic file for an actual run.
 

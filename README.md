@@ -14,7 +14,7 @@ PsychoPy Coder, two topics, six conditions. No Builder file required. Use test I
    git commit -m "first-run: initial actual Run-mode checker output"
    ```
 
-   If `python` is unavailable, try `py` or the course Python environment. Use `python check_spec.py` to see results directly. To check a single run: `python check_spec.py data/P001_events.csv`.
+   On this Windows setup, replace `python` with `& "C:\Program Files\PsychoPy\python.exe"` in PowerShell. Use `python check_spec.py` to see results directly. To check a single run: `python check_spec.py data/P001_events.csv`.
 4. If a bug is found, preserve old run files in `data/superseded/` (all three associated files; use unique subfolders), document the failed check/pilot, and commit the correction with `fix:`. Commit `pre-handoff:` before sending an existing experiment file to AI to edit. Rerun affected IDs. Do not invent fixes or timing data.
 5. After completing all six runs, regenerate fault files from a passing **actual** run and update the report:
 
@@ -24,7 +24,7 @@ PsychoPy Coder, two topics, six conditions. No Builder file required. Use test I
    python make_report.py
    ```
 
-   The initial fault suite is explicitly based on a synthetic checker fixture; it is not participant or timing evidence. `faults/README.md` gives each test and observed failure. The report is generated from data files only. Complete `pilot_notes.md` and add concise actual observations and fix details to `build_log.md`; keep the AI-use note last. Review the report and add any manual explanations of actual deviations.
+   The initial synthetic fixture is retained under `tests/`; the final fault suite uses edited copies of actual P001. Neither is participant or timing evidence. `faults/README.md` gives each test and observed failure. The report is generated from data files only. Complete `pilot_notes.md` and add concise actual observations and fix details to `build_log.md`; keep the AI-use note last. Review the report and add any manual explanations of actual deviations.
 6. Before final submission, verify `git status`, all evidence, and final checker. Add/commit changes, tag `a7-submitted`, and push if a remote is configured. Submit the repository URL and ZIP including `.git` per instructions. Example:
 
    ```powershell
@@ -34,7 +34,7 @@ PsychoPy Coder, two topics, six conditions. No Builder file required. Use test I
    git log --oneline --decorate -10
    ```
 
-   Do not tag or submit until actual run evidence is included. A remote is not configured in this starter repository; create one locally if Canvas requires URL.
+   Before tagging, include actual run evidence and confirm pilot observations. A remote is not configured in this starter repository; create one locally if Canvas requires URL.
 
 ## Reproduce checks from a fresh clone
 

@@ -1,21 +1,21 @@
 participant_id,diagram_condition,instruction_condition,phase,topic,event_id,event_type,item_id,passage_file,diagram_file,response,correct_option,accuracy,event_onset_s,event_offset_s,response_timestamp_s,rt_s,study_duration_s,fixation_onset_s,fixation_frames_expected,fixation_frames_actual,refresh_rate_hz,dropped_frames
-1,lines,general,experimental,magma,1,study,,stimuli/passages/groundwater.txt,stimuli/diagrams/groundwater_lines.png,,,,1.0,3.0,,,2,,,,60,
-1,lines,general,experimental,groundwater,2,jou,,,,3,,,3.0,,3.6,.6,,,,,60,
-1,lines,general,experimental,groundwater,3,memory,G-M02,,,D,D,1,4.5,,5.1,.6,,4.0,30,30,60,0
-1,lines,general,experimental,groundwater,4,memory,G-M03,,,B,B,1,6.0,,6.6,.6,,5.5,30,30,60,0
-1,lines,general,experimental,groundwater,5,memory,G-M06,,,A,A,1,7.5,,8.1,.6,,7.0,30,30,60,0
-1,lines,general,experimental,groundwater,6,inference,G-I01,,,C,C,1,9.0,,9.6,.6,,8.5,30,30,60,0
-1,lines,general,experimental,groundwater,7,inference,G-I03,,,D,D,1,10.5,,11.1,.6,,10.0,30,30,60,0
-1,lines,general,experimental,groundwater,8,inference,G-I04,,,A,A,1,12.0,,12.6,.6,,11.5,30,30,60,0
-1,lines,general,experimental,groundwater,9,troubleshooting,G-T01,,,Synthetic test response.,,,13.5,,14.1,.6,,13.0,30,30,60,0
-1,lines,general,experimental,groundwater,10,troubleshooting,G-T06,,,Synthetic test response.,,,15.0,,15.6,.6,,14.5,30,30,60,0
-1,lines,general,experimental,magma,11,study,,stimuli/passages/magma.txt,stimuli/diagrams/magma_lines.png,,,,16.0,18.0,,,2,,,,60,
-1,lines,general,experimental,magma,12,jou,,,,3,,,18.0,,18.6,.6,,,,,60,
-1,lines,general,experimental,magma,13,memory,V-M01,,,B,B,1,19.5,,20.1,.6,,19.0,30,30,60,0
-1,lines,general,experimental,magma,14,memory,V-M03,,,B,B,1,21.0,,21.6,.6,,20.5,30,30,60,0
-1,lines,general,experimental,magma,15,memory,V-M05,,,D,D,1,22.5,,23.1,.6,,22.0,30,30,60,0
-1,lines,general,experimental,magma,16,inference,V-I01,,,C,C,1,24.0,,24.6,.6,,23.5,30,30,60,0
-1,lines,general,experimental,magma,17,inference,V-I02,,,C,C,1,25.5,,26.1,.6,,25.0,30,30,60,0
-1,lines,general,experimental,magma,18,inference,V-I04,,,A,A,1,27.0,,27.6,.6,,26.5,30,30,60,0
-1,lines,general,experimental,magma,19,troubleshooting,V-T02,,,Synthetic test response.,,,28.5,,29.1,.6,,28.0,30,30,60,0
-1,lines,general,experimental,magma,20,troubleshooting,V-T07,,,Synthetic test response.,,,30.0,,30.6,.6,,29.5,30,30,60,0
+1,lines,general,experimental,magma,1,study,,stimuli/passages/groundwater.txt,stimuli/diagrams/groundwater_lines.png,,,,6.570531699806452,10.21849220013246,,,3.6479605003260076,,,,60.0,
+1,lines,general,experimental,groundwater,2,jou,,,,5,,,10.21849220013246,,12.301657099742442,2.083164899609983,,,,,60.0,
+1,lines,general,experimental,groundwater,3,memory,G-M02,,,D,D,1,12.842139199841768,,14.950244499836117,2.1081052999943495,,12.342913799919188,30,30,60.0,0
+1,lines,general,experimental,groundwater,4,memory,G-M03,,,C,B,0,15.498068499844521,,16.298872400075197,0.8008039002306759,,14.998587700072676,30,30,60.0,0
+1,lines,general,experimental,groundwater,5,memory,G-M06,,,C,A,0,16.8389277998358,,17.640069299843162,0.8011415000073612,,16.339812600053847,30,30,60.0,0
+1,lines,general,experimental,groundwater,6,inference,G-I01,,,B,C,0,18.180216500069946,,18.922476999927312,0.7422604998573661,,17.680387999862432,30,30,60.0,0
+1,lines,general,experimental,groundwater,7,inference,G-I03,,,C,D,0,19.462907699868083,,20.188310800120234,0.7254031002521515,,18.963127799797803,30,30,60.0,0
+1,lines,general,experimental,groundwater,8,inference,G-I04,,,C,A,0,20.72931839991361,,21.495389000047,0.7660706001333892,,20.22947879973799,30,30,60.0,0
+1,lines,general,experimental,groundwater,9,troubleshooting,G-T01,,,uguh,,,22.311438099946827,,24.806465500034392,2.495027400087565,,21.63718459988013,30,30,60.0,1
+1,lines,general,experimental,groundwater,10,troubleshooting,G-T06,,,iu,,,25.329689799807966,,27.734436399769038,2.404746599961072,,24.829226099886,30,30,60.0,0
+1,lines,general,experimental,magma,11,study,,stimuli/passages/magma.txt,stimuli/diagrams/magma_lines.png,,,,27.850590799935162,28.301154599990696,,,0.45056380005553365,,,,60.0,
+1,lines,general,experimental,magma,12,jou,,,,5,,,28.301154599990696,,29.283379499800503,0.9822248998098075,,,,,60.0,
+1,lines,general,experimental,magma,13,memory,V-M01,,,D,B,0,29.807741799857467,,30.625040399841964,0.8172985999844968,,29.308484099805355,30,30,60.0,0
+1,lines,general,experimental,magma,14,memory,V-M03,,,D,B,0,31.165545099880546,,32.22226919978857,1.056724099908024,,30.665958399884403,30,30,60.0,0
+1,lines,general,experimental,magma,15,memory,V-M05,,,D,D,1,32.74433529982343,,33.678111399989575,0.933776100166142,,32.24535509990528,30,30,60.0,0
+1,lines,general,experimental,magma,16,inference,V-I01,,,D,C,0,34.21956489980221,,34.802747199777514,0.5831822999753058,,33.71908110007644,30,30,60.0,0
+1,lines,general,experimental,magma,17,inference,V-I02,,,D,C,0,35.343063400126994,,36.210617899894714,0.8675544997677207,,34.84348479984328,30,30,60.0,0
+1,lines,general,experimental,magma,18,inference,V-I04,,,C,A,0,36.75038529979065,,37.71864129975438,0.9682559999637306,,36.25126709975302,30,30,60.0,0
+1,lines,general,experimental,magma,19,troubleshooting,V-T02,,,jb,,,38.24175379984081,,40.438882399816066,2.197128599975258,,37.7424210999161,30,30,60.0,0
+1,lines,general,experimental,magma,20,troubleshooting,V-T07,,,jhi,,,40.96074579982087,,43.320128600113094,2.3593828002922237,,40.46227819984779,30,30,60.0,0
