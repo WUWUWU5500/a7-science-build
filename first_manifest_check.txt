@@ -1,0 +1,13 @@
+
+MANIFESTS
+PASS         D1   exact condition combinations
+PASS         D2   210 sequential IDs, blocks, balance and reproducible RNG
+PASS         D3   topic sequence
+PASS         D4   six distinct existing diagram paths
+PILOT        D4   inspect six images: equivalent labels/base and supplemental cues
+PASS         D5   experimental-only manifest scope
+PASS         D6   item counts, uniqueness and order
+PASS         D7   prompt/options/key validity and balanced keys
+UNDETERMINED D7   scientific correctness requires investigator review; option display order requires pilot
+PASS         D8   225–300 words for each passage
+UNDETERMINED D8   readability estimate and investigator review separate from word counts

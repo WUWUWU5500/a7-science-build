@@ -1,0 +1,56 @@
+PASS         D2   one participant and consistent manifest assignment
+PASS         D3   two topics in order
+PASS         D4   assigned diagram path matches manifest
+PASS         D5   no practice events
+PASS         D6   complete item sequence
+PASS         Q1   logged task event order
+PILOT        Q1   instructions/end and absence of omitted tasks
+PILOT        Q2   exact instructions once in both groups; no arrow mention
+PASS         Q3   first event groundwater study and no practice
+PILOT        Q3   direct transition from instructions
+PILOT        Q4   simultaneous passage and image; immediately active Continue; no revisit or deadline
+PASS         Q5   JOU immediately after study, integer 1–5
+PILOT        Q5   exact prompt/anchors and change selection
+PASS         Q6   question types and item order
+PILOT        Q6   single question screens; no feedback or revisit
+PASS         Q7   16 fixation windows; correct executed frame counts
+PILOT        Q7   visible fixation cross; no fixation for study/JOU
+PASS         Q8   submitted MC code
+PILOT        Q8   fixed options, change selections, disabled Submit and no timeout
+PASS         Q9   nonblank troubleshooting responses; no key or score
+PILOT        Q9   blank/whitespace blocked; no feedback
+PASS         Q10  RT = detected Submit − prompt flip
+PILOT        Q10  left-down only, not release or Enter; clock origin requires source inspection
+PASS         Q11  complete responses
+PILOT        Q11  no enforced deadlines
+PASS         O1   participant_id: applicable rows, domain and consistency
+PASS         O2   diagram_condition: applicable rows, domain and consistency
+PASS         O3   instruction_condition: applicable rows, domain and consistency
+PASS         O4   phase: applicable rows, domain and consistency
+PASS         O5   topic: applicable rows, domain and consistency
+PASS         O6   event_id: applicable rows, domain and consistency
+PASS         O7   event_type: applicable rows, domain and consistency
+PASS         O8   item_id: applicable rows, domain and consistency
+PASS         O9   passage_file: applicable rows, domain and consistency
+PASS         O10  diagram_file: applicable rows, domain and consistency
+PASS         O11  response: applicable rows, domain and consistency
+PASS         O12  correct_option: applicable rows, domain and consistency
+PASS         O13  accuracy: applicable rows, domain and consistency
+PASS         O14  event_onset_s: applicable rows, domain and consistency
+PASS         O15  event_offset_s: applicable rows, domain and consistency
+PASS         O16  response_timestamp_s: applicable rows, domain and consistency
+PASS         O17  rt_s: applicable rows, domain and consistency
+PASS         O18  study_duration_s: applicable rows, domain and consistency
+PASS         O19  fixation_onset_s: applicable rows, domain and consistency
+PASS         O20  fixation_frames_expected: applicable rows, domain and consistency
+PASS         O21  fixation_frames_actual: applicable rows, domain and consistency
+PASS         O22  refresh_rate_hz: applicable rows, domain and consistency
+PASS         O23  dropped_frames: applicable rows, domain and consistency
+PASS         O24  all and only question event IDs in frame log
+PASS         O25  frame indices start at zero and are consecutive
+PASS         O26  global flip timestamps strictly increasing and endpoints linked
+PASS         O27  initial interval empty; positive intervals match timestamp differences
+PASS         I1   same-clock arithmetic and ordered offsets
+UNDETERMINED I1   physical onset/actuation; same-clock implementation requires source review
+PASS         I2   per-window and global dropped interval reconciliation
+UNDETERMINED I3   physical light onset requires photodiode; timing bins in report

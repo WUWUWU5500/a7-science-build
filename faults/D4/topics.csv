@@ -1,0 +1,3 @@
+topic,topic_order,passage_file,arrows,lines,none
+groundwater,1,stimuli/passages/groundwater.txt,missing.png,stimuli/diagrams/groundwater_lines.png,stimuli/diagrams/groundwater_none.png
+magma,2,stimuli/passages/magma.txt,stimuli/diagrams/magma_arrows.png,stimuli/diagrams/magma_lines.png,stimuli/diagrams/magma_none.png

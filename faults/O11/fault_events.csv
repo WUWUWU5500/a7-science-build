@@ -1,0 +1,21 @@
+participant_id,diagram_condition,instruction_condition,phase,topic,event_id,event_type,item_id,passage_file,diagram_file,response,correct_option,accuracy,event_onset_s,event_offset_s,response_timestamp_s,rt_s,study_duration_s,fixation_onset_s,fixation_frames_expected,fixation_frames_actual,refresh_rate_hz,dropped_frames
+1,lines,general,experimental,groundwater,1,study,,stimuli/passages/groundwater.txt,stimuli/diagrams/groundwater_lines.png,,,,1.0,3.0,,,2,,,,60,
+1,lines,general,experimental,groundwater,2,jou,,,,7,,,3.0,,3.6,.6,,,,,60,
+1,lines,general,experimental,groundwater,3,memory,G-M02,,,D,D,1,4.5,,5.1,.6,,4.0,30,30,60,0
+1,lines,general,experimental,groundwater,4,memory,G-M03,,,B,B,1,6.0,,6.6,.6,,5.5,30,30,60,0
+1,lines,general,experimental,groundwater,5,memory,G-M06,,,A,A,1,7.5,,8.1,.6,,7.0,30,30,60,0
+1,lines,general,experimental,groundwater,6,inference,G-I01,,,C,C,1,9.0,,9.6,.6,,8.5,30,30,60,0
+1,lines,general,experimental,groundwater,7,inference,G-I03,,,D,D,1,10.5,,11.1,.6,,10.0,30,30,60,0
+1,lines,general,experimental,groundwater,8,inference,G-I04,,,A,A,1,12.0,,12.6,.6,,11.5,30,30,60,0
+1,lines,general,experimental,groundwater,9,troubleshooting,G-T01,,,Synthetic test response.,,,13.5,,14.1,.6,,13.0,30,30,60,0
+1,lines,general,experimental,groundwater,10,troubleshooting,G-T06,,,Synthetic test response.,,,15.0,,15.6,.6,,14.5,30,30,60,0
+1,lines,general,experimental,magma,11,study,,stimuli/passages/magma.txt,stimuli/diagrams/magma_lines.png,,,,16.0,18.0,,,2,,,,60,
+1,lines,general,experimental,magma,12,jou,,,,3,,,18.0,,18.6,.6,,,,,60,
+1,lines,general,experimental,magma,13,memory,V-M01,,,B,B,1,19.5,,20.1,.6,,19.0,30,30,60,0
+1,lines,general,experimental,magma,14,memory,V-M03,,,B,B,1,21.0,,21.6,.6,,20.5,30,30,60,0
+1,lines,general,experimental,magma,15,memory,V-M05,,,D,D,1,22.5,,23.1,.6,,22.0,30,30,60,0
+1,lines,general,experimental,magma,16,inference,V-I01,,,C,C,1,24.0,,24.6,.6,,23.5,30,30,60,0
+1,lines,general,experimental,magma,17,inference,V-I02,,,C,C,1,25.5,,26.1,.6,,25.0,30,30,60,0
+1,lines,general,experimental,magma,18,inference,V-I04,,,A,A,1,27.0,,27.6,.6,,26.5,30,30,60,0
+1,lines,general,experimental,magma,19,troubleshooting,V-T02,,,Synthetic test response.,,,28.5,,29.1,.6,,28.0,30,30,60,0
+1,lines,general,experimental,magma,20,troubleshooting,V-T07,,,Synthetic test response.,,,30.0,,30.6,.6,,29.5,30,30,60,0
