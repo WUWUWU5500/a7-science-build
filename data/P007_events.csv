@@ -1,0 +1,21 @@
+participant_id,diagram_condition,instruction_condition,phase,topic,event_id,event_type,item_id,passage_file,diagram_file,response,correct_option,accuracy,event_onset_s,event_offset_s,response_timestamp_s,rt_s,study_duration_s,fixation_onset_s,fixation_frames_expected,fixation_frames_actual,refresh_rate_hz,dropped_frames
+7,none,tracing,experimental,groundwater,1,study,,stimuli/passages/groundwater.txt,stimuli/diagrams/groundwater_none.png,,,,28.950419100001454,71.33883689995855,,,42.3884177999571,,,,60.0,
+7,none,tracing,experimental,groundwater,2,jou,,,,2,,,71.33883689995855,,76.45425589988008,5.1154189999215305,,,,,60.0,
+7,none,tracing,experimental,groundwater,3,memory,G-M02,,,D,D,1,76.9777636998333,,86.70749389985576,9.729730200022459,,76.47781429998577,30,30,60.0,0
+7,none,tracing,experimental,groundwater,4,memory,G-M03,,,B,B,1,87.24770799977705,,95.54463619971648,8.29692819993943,,86.74818489979953,30,30,60.0,0
+7,none,tracing,experimental,groundwater,5,memory,G-M06,,,D,A,0,96.08506529964507,,106.78111890004948,10.696053600404412,,95.58580659981817,30,30,60.0,0
+7,none,tracing,experimental,groundwater,6,inference,G-I01,,,C,C,1,107.32164239976555,,120.41559949982911,13.093957100063562,,106.82174529973418,30,30,60.0,0
+7,none,tracing,experimental,groundwater,7,inference,G-I03,,,D,D,1,120.95767419971526,,130.9203395000659,9.962665300350636,,120.45723659964278,30,30,60.0,0
+7,none,tracing,experimental,groundwater,8,inference,G-I04,,,D,A,0,131.46048779971898,,153.80065449979156,22.340166700072587,,130.96046869968995,30,30,60.0,0
+7,none,tracing,experimental,groundwater,9,troubleshooting,G-T01,,,maybe the layers of the ground block the water,,,154.4411717997864,,180.6690761996433,26.227904399856925,,153.94140530005097,30,30,60.0,0
+7,none,tracing,experimental,groundwater,10,troubleshooting,G-T06,,,i dont know this,,,181.19087979989126,,224.4385601999238,43.24768040003255,,180.69086720002815,30,30,60.0,0
+7,none,tracing,experimental,magma,11,study,,stimuli/passages/magma.txt,stimuli/diagrams/magma_none.png,,,,224.55309549998492,286.1405590996146,,,61.5874635996297,,,,60.0,
+7,none,tracing,experimental,magma,12,jou,,,,2,,,286.1405590996146,,289.3563781999983,3.215819100383669,,,,,60.0,
+7,none,tracing,experimental,magma,13,memory,V-M01,,,C,B,0,289.8793937996961,,306.42119559971616,16.54180180002004,,289.3785323998891,30,30,60.0,0
+7,none,tracing,experimental,magma,14,memory,V-M03,,,B,B,1,306.9618059997447,,314.492220999673,7.530414999928325,,306.4622883000411,30,30,60.0,0
+7,none,tracing,experimental,magma,15,memory,V-M05,,,C,D,0,315.0145938000642,,328.09266550000757,13.078071699943393,,314.5148293999955,30,30,60.0,0
+7,none,tracing,experimental,magma,16,inference,V-I01,,,C,C,1,328.6329772998579,,358.4361104997806,29.80313319992274,,328.13340819999576,30,30,60.0,0
+7,none,tracing,experimental,magma,17,inference,V-I02,,,B,C,0,358.9770224997774,,383.9586412999779,24.981618800200522,,358.47751719970256,30,30,60.0,0
+7,none,tracing,experimental,magma,18,inference,V-I04,,,B,A,0,384.49826449994,,396.1935294996947,11.695264999754727,,383.9987685997039,30,30,60.0,0
+7,none,tracing,experimental,magma,19,troubleshooting,V-T02,,,the hot mantle is not hot enough for build a ridge ,,,396.716928999871,,435.4837293997407,38.76680039986968,,396.2174290996045,30,30,60.0,0
+7,none,tracing,experimental,magma,20,troubleshooting,V-T07,,,the subduction of the seafloor going forward,,,436.00502679962665,,472.1380292996764,36.13300250004977,,435.5046409997158,30,30,60.0,0
