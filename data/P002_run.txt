@@ -1,0 +1,4 @@
+run_label=video
+measured_refresh_hz=60.10724339054669
+selected_refresh_hz=60.0
+window_px=[np.int64(1920), np.int64(1080)]

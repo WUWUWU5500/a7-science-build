@@ -1,0 +1,21 @@
+participant_id,diagram_condition,instruction_condition,phase,topic,event_id,event_type,item_id,passage_file,diagram_file,response,correct_option,accuracy,event_onset_s,event_offset_s,response_timestamp_s,rt_s,study_duration_s,fixation_onset_s,fixation_frames_expected,fixation_frames_actual,refresh_rate_hz,dropped_frames
+3,lines,tracing,experimental,groundwater,1,study,,stimuli/passages/groundwater.txt,stimuli/diagrams/groundwater_lines.png,,,,6.7524285996332765,8.568355599883944,,,1.8159270002506673,,,,60.0,
+3,lines,tracing,experimental,groundwater,2,jou,,,,3,,,8.568355599883944,,10.392815699800849,1.8244600999169052,,,,,60.0,
+3,lines,tracing,experimental,groundwater,3,memory,G-M02,,,D,D,1,10.93360359966755,,12.916799400001764,1.9831958003342152,,10.434364199638367,30,30,60.0,0
+3,lines,tracing,experimental,groundwater,4,memory,G-M03,,,B,B,1,13.462974099908024,,16.37849189992994,2.9155178000219166,,12.963723899796605,30,30,60.0,0
+3,lines,tracing,experimental,groundwater,5,memory,G-M06,,,C,A,0,16.919807199854404,,17.869564599823207,0.9497573999688029,,16.419905899558216,30,30,60.0,0
+3,lines,tracing,experimental,groundwater,6,inference,G-I01,,,C,C,1,18.4353861999698,,19.135844999924302,0.7004587999545038,,17.911016199737787,30,30,60.0,1
+3,lines,tracing,experimental,groundwater,7,inference,G-I03,,,B,D,0,19.67671319982037,,20.66017559962347,0.983462399803102,,19.176971799694,30,30,60.0,0
+3,lines,tracing,experimental,groundwater,8,inference,G-I04,,,C,A,0,21.20078769978136,,22.250653899740428,1.0498661999590695,,20.701363599859178,30,30,60.0,0
+3,lines,tracing,experimental,groundwater,9,troubleshooting,G-T01,,,this is  mental tracing ,,,22.89179929997772,,33.57464739959687,10.68284809961915,,22.39215359976515,30,30,60.0,0
+3,lines,tracing,experimental,groundwater,10,troubleshooting,G-T06,,,this is mental tacing,,,34.09636419964954,,42.76788039971143,8.671516200061888,,33.59709979966283,30,30,60.0,0
+3,lines,tracing,experimental,magma,11,study,,stimuli/passages/magma.txt,stimuli/diagrams/magma_lines.png,,,,42.86290119960904,43.53001379966736,,,0.6671126000583172,,,,60.0,
+3,lines,tracing,experimental,magma,12,jou,,,,3,,,43.53001379966736,,45.21296779997647,1.6829540003091097,,,,,60.0,
+3,lines,tracing,experimental,magma,13,memory,V-M01,,,C,B,0,45.73632189957425,,47.78639969974756,2.0500778001733124,,45.23741449974477,30,30,60.0,0
+3,lines,tracing,experimental,magma,14,memory,V-M03,,,B,B,1,48.32726619997993,,49.685979599598795,1.358713399618864,,47.827445099595934,30,30,60.0,0
+3,lines,tracing,experimental,magma,15,memory,V-M05,,,B,D,0,50.207922799978405,,51.19210859993473,0.9841857999563217,,49.70790339959785,30,30,60.0,0
+3,lines,tracing,experimental,magma,16,inference,V-I01,,,C,C,1,51.73219619970769,,52.866751099936664,1.1345549002289772,,51.23267850000411,30,30,60.0,0
+3,lines,tracing,experimental,magma,17,inference,V-I02,,,C,C,1,53.40618669986725,,53.98982419958338,0.5836374997161329,,52.9069248996675,30,30,60.0,0
+3,lines,tracing,experimental,magma,18,inference,V-I04,,,C,A,0,54.53106429986656,,55.33144330000505,0.8003790001384914,,54.03131389990449,30,30,60.0,0
+3,lines,tracing,experimental,magma,19,troubleshooting,V-T02,,,with line,,,55.85511989984661,,60.70760599989444,4.852486100047827,,55.354874099604785,30,30,60.0,0
+3,lines,tracing,experimental,magma,20,troubleshooting,V-T07,,,with line,,,61.22931049996987,,64.61162849981338,3.382317999843508,,60.72965209977701,30,30,60.0,0

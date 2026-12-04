@@ -1,0 +1,21 @@
+participant_id,diagram_condition,instruction_condition,phase,topic,event_id,event_type,item_id,passage_file,diagram_file,response,correct_option,accuracy,event_onset_s,event_offset_s,response_timestamp_s,rt_s,study_duration_s,fixation_onset_s,fixation_frames_expected,fixation_frames_actual,refresh_rate_hz,dropped_frames
+4,none,tracing,experimental,groundwater,1,study,,stimuli/passages/groundwater.txt,stimuli/diagrams/groundwater_none.png,,,,3.4385946998372674,4.155076699797064,,,0.7164819999597967,,,,60.0,
+4,none,tracing,experimental,groundwater,2,jou,,,,4,,,4.155076699797064,,5.405062600038946,1.2499859002418816,,,,,60.0,
+4,none,tracing,experimental,groundwater,3,memory,G-M02,,,D,D,1,5.947537399828434,,7.8135937000624835,1.8660563002340496,,5.447879099752754,30,30,60.0,0
+4,none,tracing,experimental,groundwater,4,memory,G-M03,,,B,B,1,8.360977899748832,,9.561538999900222,1.2005611001513898,,7.861265699844807,30,30,60.0,0
+4,none,tracing,experimental,groundwater,5,memory,G-M06,,,B,A,0,10.101616099942476,,10.926830600015819,0.8252145000733435,,9.602390499785542,30,30,60.0,0
+4,none,tracing,experimental,groundwater,6,inference,G-I01,,,C,C,1,11.468788899946958,,12.33463399996981,0.8658451000228524,,10.968175100162625,30,30,60.0,0
+4,none,tracing,experimental,groundwater,7,inference,G-I03,,,C,D,0,12.875687099993229,,13.808859500102699,0.9331724001094699,,12.375839199870825,30,30,60.0,0
+4,none,tracing,experimental,groundwater,8,inference,G-I04,,,B,A,0,14.349788799881935,,15.499884800054133,1.1500960001721978,,13.849975999910384,30,30,60.0,0
+4,none,tracing,experimental,groundwater,9,troubleshooting,G-T01,,,no arrow,,,16.14072240004316,,20.960153399966657,4.819430999923497,,15.641033300198615,30,30,60.0,0
+4,none,tracing,experimental,groundwater,10,troubleshooting,G-T06,,,no arrow,,,21.482539599761367,,24.3569312999025,2.874391700141132,,20.98254070011899,30,30,60.0,0
+4,none,tracing,experimental,magma,11,study,,stimuli/passages/magma.txt,stimuli/diagrams/magma_none.png,,,,24.522705200128257,24.939293600153178,,,0.4165884000249207,,,,60.0,
+4,none,tracing,experimental,magma,12,jou,,,,3,,,24.939293600153178,,25.989511699881405,1.0502180997282267,,,,,60.0,
+4,none,tracing,experimental,magma,13,memory,V-M01,,,C,B,0,26.511213399935514,,27.536954099778086,1.0257406998425722,,26.010798499919474,30,30,60.0,0
+4,none,tracing,experimental,magma,14,memory,V-M03,,,B,B,1,28.077122599817812,,29.27712839981541,1.200005799997598,,27.57733630016446,30,30,60.0,0
+4,none,tracing,experimental,magma,15,memory,V-M05,,,C,D,0,29.79904090007767,,32.16508990013972,2.3660490000620484,,29.298988199792802,30,30,60.0,0
+4,none,tracing,experimental,magma,16,inference,V-I01,,,C,C,1,32.70582729997113,,33.98884500004351,1.283017700072378,,32.2061115000397,30,30,60.0,0
+4,none,tracing,experimental,magma,17,inference,V-I02,,,C,C,1,34.52987000020221,,35.630668099969625,1.1007980997674167,,34.03017049981281,30,30,60.0,0
+4,none,tracing,experimental,magma,18,inference,V-I04,,,C,A,0,36.19582029990852,,37.2801719000563,1.0843516001477838,,35.6717646997422,30,30,60.0,1
+4,none,tracing,experimental,magma,19,troubleshooting,V-T02,,,no arrow,,,37.82809399999678,,42.05041849985719,4.222324499860406,,37.303150199819356,30,30,60.0,1
+4,none,tracing,experimental,magma,20,troubleshooting,V-T07,,,no arrow,,,42.57038109982386,,45.303232999984175,2.7328519001603127,,42.07044509984553,30,30,60.0,0
