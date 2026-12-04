@@ -1,5 +1,5 @@
 """Check manifests, event logs and paired frame logs. No PsychoPy dependency."""
-import argparse, csv, math, collections, re
+import argparse, csv, math, collections, re, sys
 from pathlib import Path
 from generate_assignments import generate, CONDITIONS
 ROOT=Path(__file__).resolve().parent
@@ -42,7 +42,7 @@ def manifests(base=ROOT,assignments=None,topics=None,items=None,passages=None):
     r.test('D6','item counts, uniqueness and order',counts)
     r.test('D7','prompt/options/key validity and balanced keys',lambda:len({x['item_id'] for x in q})==16 and all(x['prompt'].strip() and ((x['correct_option'] in 'ABCD' and len(x['correct_option'])==1 and all(x[c].strip() for c in 'ABCD') and len({x[c] for c in 'ABCD'})==4) if x['event_type'] in MC else x['event_type']=='troubleshooting' and not any(x[c] for c in ['A','B','C','D','correct_option'])) for x in q) and collections.Counter(x['correct_option'] for x in q if x['event_type'] in MC)==dict(A=3,B=3,C=3,D=3))
     r.note('D7','UNDETERMINED','scientific correctness requires investigator review; option display order requires pilot')
-    r.test('D8','225–300 words for each passage',lambda:all(225<=len((Path(passages[x['topic']]) if passages and x['topic'] in passages else base/x['passage_file']).read_text(encoding='utf-8').split())<=300 for x in t))
+    r.test('D8','225-300 words for each passage',lambda:all(225<=len((Path(passages[x['topic']]) if passages and x['topic'] in passages else base/x['passage_file']).read_text(encoding='utf-8').split())<=300 for x in t))
     r.note('D8','UNDETERMINED','readability estimate and investigator review separate from word counts')
     return r
 
@@ -71,7 +71,7 @@ def events(ep,fp,base=ROOT):
     r.test('Q3','first event groundwater study and no practice',lambda:bool(e) and (e[0]['topic'],e[0]['event_type'])==('groundwater','study') and all(x['phase']=='experimental' for x in e))
     r.note('Q3','PILOT','direct transition from instructions')
     r.note('Q4','PILOT','simultaneous passage and image; immediately active Continue; no revisit or deadline')
-    r.test('Q5','JOU immediately after study, integer 1–5',lambda:len(e)==20 and all(e[i]['event_type']=='study' and e[i+1]['event_type']=='jou' and e[i]['topic']==e[i+1]['topic'] and e[i+1]['response'] in '12345' and len(e[i+1]['response'])==1 for i in [0,10]))
+    r.test('Q5','JOU immediately after study, integer 1-5',lambda:len(e)==20 and all(e[i]['event_type']=='study' and e[i+1]['event_type']=='jou' and e[i]['topic']==e[i+1]['topic'] and e[i+1]['response'] in '12345' and len(e[i+1]['response'])==1 for i in [0,10]))
     r.note('Q5','PILOT','exact prompt/anchors and change selection')
     r.test('Q6','question types and item order',seq)
     r.note('Q6','PILOT','single question screens; no feedback or revisit')
@@ -82,7 +82,7 @@ def events(ep,fp,base=ROOT):
     r.note('Q8','PILOT','fixed options, change selections, disabled Submit and no timeout')
     r.test('Q9','nonblank troubleshooting responses; no key or score',lambda:len(on({'troubleshooting'}))==4 and all(x['response'].strip() and not x['correct_option'] and not x['accuracy'] for x in on({'troubleshooting'})))
     r.note('Q9','PILOT','blank/whitespace blocked; no feedback')
-    r.test('Q10','RT = detected Submit − prompt flip',lambda:per('rt_s',responses,lambda x:num(x['rt_s'])>=0 and num(x['response_timestamp_s'])>=num(x['event_onset_s']) and near(x['rt_s'],num(x['response_timestamp_s'])-num(x['event_onset_s']))))
+    r.test('Q10','RT = detected Submit - prompt flip',lambda:per('rt_s',responses,lambda x:num(x['rt_s'])>=0 and num(x['response_timestamp_s'])>=num(x['event_onset_s']) and near(x['rt_s'],num(x['response_timestamp_s'])-num(x['event_onset_s']))))
     r.note('Q10','PILOT','left-down only, not release or Enter; clock origin requires source inspection')
     r.test('Q11','complete responses',lambda:len(e)==20 and len(on(responses))==18 and all(x['response'].strip() for x in on(responses)))
     r.note('Q11','PILOT','no enforced deadlines')
@@ -123,6 +123,9 @@ def events(ep,fp,base=ROOT):
     return r
 
 def main():
+    # Windows console/redirection may use a legacy code page.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="backslashreplace")
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('path',nargs='?',type=Path,help='event/manifest/fault CSV; default: manifests and all current runs'); p.add_argument('--frames',type=Path); p.add_argument('--manifest',choices=['assignments','topics','items']); p.add_argument('--passage-topic',choices=TOPICS); args=p.parse_args()
     try:
         if args.manifest: rs=[manifests(**{args.manifest:args.path})]
